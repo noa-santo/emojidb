@@ -1,0 +1,41 @@
+{
+  "name": "emojidb",
+  "title": "EmojiDB",
+  "description": "Search emojidb.org for emojis, copy them to your clipboard, and keep a favorites list.",
+  "icon": "extension_icon.png",
+  "author": "noa-santo",
+  "license": "MIT",
+  "version": "1.0.0",
+  "categories": [
+    "Fun",
+    "Applications"
+  ],
+  "commands": [
+    {
+      "name": "search-emojis",
+      "title": "Search EmojiDB",
+      "description": "Search emojidb.org and copy or favorite results",
+      "mode": "view"
+    },
+    {
+      "name": "favorite-emojis",
+      "title": "Search Favorite Emojis",
+      "description": "Search through the emojis you've favorited",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@vicinae/api": "^0.24.0",
+    "cheerio": "^1.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "19.1.17",
+    "typescript": "5.9.2"
+  },
+  "scripts": {
+    "build": "vici build",
+    "dev": "vici develop",
+    "lint": "vici lint"
+  }
+}
