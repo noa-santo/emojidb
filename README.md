@@ -1,4 +1,4 @@
-# emojidb
+# vicinae-emojidb
 
 Search [emojidb.org](https://emojidb.org/) from Vicinae, copy results to your
 clipboard, and keep a separate favorites list you can search through too.
@@ -61,7 +61,7 @@ the NixOS module rather than home-manager) list.
     # ... your existing inputs ...
     vicinae.url = "github:vicinaehq/vicinae";
     emojidb-extension = {
-      url = "github:noa-santo/emojidb"; 
+      url = "github:noa-santo/vicinae-emojidb"; 
       inputs.nixpkgs.follows = "nixpkgs"; 
     };
   };
