@@ -14,19 +14,7 @@ clipboard, and keep a separate favorites list you can search through too.
 ## How the search works
 
 emojidb.org doesn't expose a public API, so `src/lib/emojidb.ts` fetches the
-rendered page at `https://emojidb.org/<query>` and scrapes it, in order
-of preference:
-
-1. The Next.js `__NEXT_DATA__` hydration payload embedded in the page, if
-   present it looks for an array of emoji-like strings anywhere in it.
-2. A generic DOM heuristic: group leaf elements by tag+class, take the
-   largest group of "emoji-like" text.
-3. A last-resort regex pull of pictographic clusters from the page text.
-
-This is inherently a bit fragile since it depends on markup I don't control.
-If results ever come back empty or wrong, that's the first place to look
-inspect the page in a browser's devtools and adjust the selectors/heuristics
-in `extractViaDom`/`extractFromNextData`.
+rendered page at `https://emojidb.org/<query>` and scrapes it by looking for divs with the emoji class.
 
 ## Development
 
