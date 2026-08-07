@@ -1,5 +1,5 @@
 {
-  description = "emojidb; a Vicinae extension for searching emojidb.org";
+  description = "vicinae-emojidb; a Vicinae extension for searching emojidb.org";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -20,7 +20,7 @@
         in
         {
           default = pkgs.mkVicinaeExtension {
-            pname = "emojidb";
+            pname = "vicinae-emojidb";
             version = "1.0.0";
             src = ./.;
           };
@@ -34,11 +34,10 @@
           default = pkgs.mkShell {
             packages = with pkgs; [
               nodejs_22
-              pnpm
             ];
 
             shellHook = ''
-              echo "emojidb dev shell: run 'pnpm install' once, then 'pnpm run dev' to develop against a running Vicinae instance."
+              echo "emojidb dev shell: run 'npm install' once, then 'npm run dev' to develop against a running Vicinae instance."
             '';
           };
         });

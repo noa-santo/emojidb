@@ -1,5 +1,5 @@
 {
-  "name": "emojidb",
+  "name": "vicinae-emojidb",
   "title": "EmojiDB",
   "description": "Search emojidb.org for emojis, copy them to your clipboard, and keep a favorites list.",
   "icon": "extension_icon.png",

@@ -23,10 +23,10 @@ This repo ships a Nix flake with a devShell (Node.js + pnpm) everything else
 
 ```bash
 nix develop            # or: direnv allow, if you use direnv (.envrc is included)
-pnpm install
-pnpm run lint            # validates package.json against the Vicinae manifest schema
-pnpm run dev              # hot-reloads against a running Vicinae instance
-pnpm run build             # bundles the extension to ~/.local/share/vicinae/extensions/emojidb
+npm install
+npm run lint            # validates package.json against the Vicinae manifest schema
+npm run dev              # hot-reloads against a running Vicinae instance
+npm run build             # bundles the extension to ~/.local/share/vicinae/extensions/emojidb
 ```
 
 `npm run dev` requires Vicinae itself to be running (`vicinae` or the
